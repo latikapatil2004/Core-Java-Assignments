@@ -13,5 +13,13 @@ Find a pair where the smaller element appears before the larger element and the 
 
 class Qs44
 {
-
+	public static void main(String[]args)
+	{
+		int arr[]={7, 9, 5, 6, 13, 2};
+		for(int i=0;i<arr.length;i++)
+		{
+			
+		}
+		
+	}
 }
