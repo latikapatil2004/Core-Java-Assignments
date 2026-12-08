@@ -1,0 +1,26 @@
+/*63. Write a Java program to remove duplicate characters. Keep only the first occurrence. 
+Input: Enter string: programming 
+Output: progamin 
+Input: Take input from user as shown above. 
+Output: Display the result as shown above. 
+Explanation: The program follows the logic described in the question. It processes the input according to the 
+requirement and produces the expected output. Use appropriate loops, conditions, and string methods to 
+achieve the desired result.*/
+
+import java.util.*;
+class Qs27
+{
+	public static void main(String[]args)
+	{
+		String s="programming";
+	LinkedHashSet<Character>set=new LinkedHashSet<>();
+	   for(int i=0;i<s.length();i++)
+	   {
+		   char ch=s.charAt(i);
+		   set.add(ch);
+	   }
+	   for(char ch:set)
+	   System.out.print(ch);
+	}
+}
+			  
