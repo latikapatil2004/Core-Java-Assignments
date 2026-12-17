@@ -1,32 +1,26 @@
-/*Using ListIterator : ListIterator is a interface from java.util package and which is used for fetch data in forward direction as well as in backward directions 
-And this interface only works with List collection and it is a child of Iterator means all methods of Iterator present in ListIterator.
-
-Syntax to create reference of ListIterator 
-________________________________________________________
-ListIterator ref=collref.listIterator(int index): this method can travel collection by using specified index using forward direction fetching and backward direction fetching.
+/*Q9. Find Common Elements
+Problem Statement: Given two ArrayLists, find all common elements between them. Display each common element only once.
+Input:
+List 1: 10 20 30 40 50
+List 2: 30 40 60 70 10
+Output:
+Common Elements: 10 30 40
 */
-
-
 
 import java.util.*;
 class Qs8
 {
 	public static void main(String[]args)
 	{
-		Vector v=new Vector();
-		v.add(100);
-		v.add(20);
-		v.add(30);
-		v.add(100);
-		v.add(20);
-		v.add(30);
-		ListIterator li= v.listIterator(0);
-		System.out.println("Data travell using forword direction ");
-		while(li.hasNext())
+		List<Integer>List1=List.of(10 ,20, 30, 40, 50);
+		List<Integer>List2=List.of(30,40,60,70,10);
+		for(int i=0;i<List1.size();i++)
 		{
-			Object obj =li.next();
-			System.out.print(" "+obj);
+			if(List1.contains(List2.get(i))
+			{
+				System.out.println(List1.get(i));
+			}
 		}
-		
+
 	}
 }
