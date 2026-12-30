@@ -1,21 +1,51 @@
-class  Qs2{
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=next;
+	}
+	
+}
+class Qs2
+{
 	public static void main(String[]args)
 	{
-		
-		int sum=0;
-		int totsum=0;
-		int arr[]={1,2,4,6};
-		for(int i=1;i<=6;i++)
-		{
-		for(int j=0;j<arr.length;j++)
-		{
-			if(i!=arr[j])
-			{
-				
-		     System.out.println(i);
-		}
-		}
-		
+	Node first=new Node(10);
+	Node second=new Node(20);
+	Node third=new Node(30);
+	Node fourth=new Node(50);
+	  
+	  first.next=second;
+	  second.next=third;
+	  third.next=fourth;
+	  
+	  Node head=first;
+	  
+	  int search=30;
+	  Node temp=head;
+	  boolean found=false;
+	  while(temp!=null)
+	  {
+		  if(temp.data==search)
+		  {  
+		   found=true;
+		    break;
+		  }
+			 temp=temp.next;
+		 
+	  }
+	  
+	   
+	   if(found)
+	   {
+	  System.out.println("Data found");
+	  }
+	  else
+	  {
+		  System.out.println("Not found");
+	  }
 	}
-}
 }

@@ -1,32 +1,38 @@
-/*Q1. Remove Duplicate Elements
-Problem Statement: Given a Vector containing integer elements, remove all duplicate elements while maintaining the original insertion order.
-Input:
-10 20 30 10 40 20 50
-Output:
-10 20 30 40 50
-Constraint: Do not change the original order of unique elements.
-*/
 
 
-import java.util.*;
+class Node
+{
+	int data;
+	Node next;
+	Node(int data)
+	{
+		this.data=data;
+		this.next=null;
+	}
+	
+}
 class Qs1
 {
 	public static void main(String[]args)
 	{
-		Vector<Integer>v=new Vector<>();
-		v.add(10);
-		v.add(20);
-		v.add(30);
-		v.add(10);
-		v.add(40);
-		v.add(20);
-		v.add(50);
-		LinkedHashSet<Integer>ls=new LinkedHashSet<>();
-		for(int i=0;i<v.size();i++)
-		{
-			ls.add(v.get(i));
-		}
-		System.out.print(ls);
+		Node first=new Node(10);
+		Node second=new Node(20);
+		Node third=new Node(30);
+		Node fourth=new Node(40);
 		
+		first.next=second;
+		second.next=third;
+		third.next=fourth;
+		Node head=first;
+		Node temp=head;
+		
+		 while (temp != null) {
+            System.out.print(temp.data + " -> ");
+            temp = temp.next;
+        }
+		
+         System.out.print("null");
 	}
 }
+		
+	
